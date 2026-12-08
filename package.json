@@ -1,0 +1,11 @@
+{
+  "name": "asistente-financiero-visual",
+  "version": "1.0.0",
+  "description": "PWA con TensorFlow.js para reconocer billetes y monedas mexicanos en tiempo real (accesibilidad visual).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "test": "node tests/logic.test.mjs"
+  }
+}

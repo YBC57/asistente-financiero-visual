@@ -1,0 +1,13 @@
+[
+  { "id": 0, "name": "billete_20", "kind": "billete", "value": 20 },
+  { "id": 1, "name": "billete_50", "kind": "billete", "value": 50 },
+  { "id": 2, "name": "billete_100", "kind": "billete", "value": 100 },
+  { "id": 3, "name": "billete_200", "kind": "billete", "value": 200 },
+  { "id": 4, "name": "billete_500", "kind": "billete", "value": 500 },
+  { "id": 5, "name": "billete_1000", "kind": "billete", "value": 1000 },
+  { "id": 6, "name": "moneda_1", "kind": "moneda", "value": 1 },
+  { "id": 7, "name": "moneda_2", "kind": "moneda", "value": 2 },
+  { "id": 8, "name": "moneda_5", "kind": "moneda", "value": 5 },
+  { "id": 9, "name": "moneda_10", "kind": "moneda", "value": 10 },
+  { "id": 10, "name": "moneda_20", "kind": "moneda", "value": 20 }
+]

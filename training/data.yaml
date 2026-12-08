@@ -1,0 +1,19 @@
+# Configuración del dataset en formato YOLO.
+# El ORDEN de las clases debe coincidir con model/labels.json (ids 0 a 10).
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: billete_20
+  1: billete_50
+  2: billete_100
+  3: billete_200
+  4: billete_500
+  5: billete_1000
+  6: moneda_1
+  7: moneda_2
+  8: moneda_5
+  9: moneda_10
+  10: moneda_20
